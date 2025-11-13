@@ -22,3 +22,8 @@ This project automates the process of creating multiple users in a Linux system.
 The input file contains usernames and their group memberships.
 
 ## Example: `users.txt`
+
+## Output:
+  <img width="471" height="81" alt="image" src="https://github.com/user-attachments/assets/11b44bf0-90b9-4de5-be10-1a3268b5e250" />
+
+
