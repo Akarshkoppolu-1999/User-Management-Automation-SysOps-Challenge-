@@ -1,10 +1,24 @@
-#  User Management Automation (SysOps Challenge)
 
-## Purpose
-This project automates the process of creating new user accounts in a Linux system.  
-It reads a text file that contains usernames and their group memberships, then creates each user, assigns groups, generates random passwords, and logs all actions.
+## User-Management-Automation-SysOps-Challenge
 
----
+Project Purpose:-
+This project automates the process of creating multiple users in a Linux system.Instead of adding each user manually, this Bash script reads a text file and:
 
-##  Input File Format
-Each line in the input file should look like this:
+## Steps:-
+1. Reads each line from the input file.
+2. Skips lines starting with `#` or blank lines.
+3. Splits each line into:
+- Username (before `;`)
+- Group list (after `;`)
+4. Checks if each group exists; if not, it creates it.
+5. Creates a new user with a home directory `/home/username`.
+6. Generates a random 12-character password.
+7. Assigns the user to the required groups.
+8. Saves the username and password in `/var/secure/user_passwords.txt`.
+9. Logs all actions in `/var/log/user_management.log`.
+
+## Input File Format:-
+
+The input file contains usernames and their group memberships.
+
+## Example: `users.txt`
